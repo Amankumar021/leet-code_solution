@@ -77,6 +77,7 @@ a repo based on solution on leetcode
 | [3024-type-of-triangle](https://github.com/Amankumar021/leet-code_solution/tree/master/3024-type-of-triangle) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Amankumar021/leet-code_solution/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Amankumar021/leet-code_solution/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Amankumar021/leet-code_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Amankumar021/leet-code_solution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/Amankumar021/leet-code_solution/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Amankumar021/leet-code_solution/tree/master/3871-count-commas-in-range-ii) |
@@ -109,6 +110,7 @@ a repo based on solution on leetcode
 | [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/Amankumar021/leet-code_solution/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Amankumar021/leet-code_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Amankumar021/leet-code_solution/tree/master/3723-maximize-sum-of-squares-of-digits) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Amankumar021/leet-code_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Array
 |  |
 | ------- |
@@ -153,6 +155,7 @@ a repo based on solution on leetcode
 | [3331-find-subtree-sizes-after-changes](https://github.com/Amankumar021/leet-code_solution/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Amankumar021/leet-code_solution/tree/master/3364-minimum-positive-sum-subarray) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Amankumar021/leet-code_solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Amankumar021/leet-code_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Amankumar021/leet-code_solution/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Amankumar021/leet-code_solution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Amankumar021/leet-code_solution/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -311,6 +314,7 @@ a repo based on solution on leetcode
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Amankumar021/leet-code_solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Amankumar021/leet-code_solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3024-type-of-triangle](https://github.com/Amankumar021/leet-code_solution/tree/master/3024-type-of-triangle) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Amankumar021/leet-code_solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Polygons
 |  |
 | ------- |
