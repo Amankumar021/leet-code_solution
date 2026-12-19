@@ -116,6 +116,7 @@ a repo based on solution on leetcode
 | ------- |
 | [0001-two-sum](https://github.com/Amankumar021/leet-code_solution/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Amankumar021/leet-code_solution/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/Amankumar021/leet-code_solution/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/Amankumar021/leet-code_solution/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/Amankumar021/leet-code_solution/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Amankumar021/leet-code_solution/tree/master/0049-group-anagrams) |
@@ -175,6 +176,7 @@ a repo based on solution on leetcode
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Amankumar021/leet-code_solution/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Amankumar021/leet-code_solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/Amankumar021/leet-code_solution/tree/master/0031-next-permutation) |
 | [0125-valid-palindrome](https://github.com/Amankumar021/leet-code_solution/tree/master/0125-valid-palindrome) |
@@ -307,6 +309,7 @@ a repo based on solution on leetcode
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/Amankumar021/leet-code_solution/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/Amankumar021/leet-code_solution/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/Amankumar021/leet-code_solution/tree/master/0169-majority-element) |
 | [0389-find-the-difference](https://github.com/Amankumar021/leet-code_solution/tree/master/0389-find-the-difference) |
