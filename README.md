@@ -67,6 +67,7 @@ a repo based on solution on leetcode
 | [0048-rotate-image](https://github.com/Amankumar021/leet-code_solution/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/Amankumar021/leet-code_solution/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Amankumar021/leet-code_solution/tree/master/0067-add-binary) |
+| [0319-bulb-switcher](https://github.com/Amankumar021/leet-code_solution/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Amankumar021/leet-code_solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/Amankumar021/leet-code_solution/tree/master/0836-rectangle-overlap) |
 | [0989-add-to-array-form-of-integer](https://github.com/Amankumar021/leet-code_solution/tree/master/0989-add-to-array-form-of-integer) |
@@ -452,4 +453,8 @@ a repo based on solution on leetcode
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Amankumar021/leet-code_solution/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Amankumar021/leet-code_solution/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
