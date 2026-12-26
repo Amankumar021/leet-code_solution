@@ -7,16 +7,15 @@ public:
         int n = bulbs.size();
 
         for(int i =0; i<n; i++){
-            if(mp.find(bulbs[i])!=mp.end()){
-                mp.erase(bulbs[i]);
-            }else{
-                mp[bulbs[i]]=1;
-            }
+            mp[bulbs[i]]++;
         }
 
         for(auto &it: mp){
-            vec.push_back(it.first);
+            if(it.second%2!=0)
+                vec.push_back(it.first);
         }
+
+        // sort(vec.begin(), vec.end());
 
         return vec;   
     }
