@@ -15,7 +15,7 @@ public:
                 vec.push_back(it.first);
         }
 
-        // sort(vec.begin(), vec.end());
+        sort(vec.begin(), vec.end());
 
         return vec;   
     }
