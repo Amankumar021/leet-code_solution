@@ -1,7 +1,7 @@
 class Solution {
 public:
     vector<int> toggleLightBulbs(vector<int>& bulbs) {
-        map<int,int> mp;
+        unordered_map<int,int> mp;
         vector<int> vec;
 
         int n = bulbs.size();
