@@ -90,6 +90,7 @@ a repo based on solution on leetcode
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Amankumar021/leet-code_solution/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Amankumar021/leet-code_solution/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/Amankumar021/leet-code_solution/tree/master/0278-first-bad-version) |
 | [0658-find-k-closest-elements](https://github.com/Amankumar021/leet-code_solution/tree/master/0658-find-k-closest-elements) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Amankumar021/leet-code_solution/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Amankumar021/leet-code_solution/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -463,4 +464,8 @@ a repo based on solution on leetcode
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Amankumar021/leet-code_solution/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Amankumar021/leet-code_solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
