@@ -85,6 +85,7 @@ a repo based on solution on leetcode
 | [3871-count-commas-in-range-ii](https://github.com/Amankumar021/leet-code_solution/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Amankumar021/leet-code_solution/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Amankumar021/leet-code_solution/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Amankumar021/leet-code_solution/tree/master/3894-traffic-signal-color) |
 ## Binary Search
 |  |
 | ------- |
@@ -183,6 +184,7 @@ a repo based on solution on leetcode
 | [2390-removing-stars-from-a-string](https://github.com/Amankumar021/leet-code_solution/tree/master/2390-removing-stars-from-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Amankumar021/leet-code_solution/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3842-toggle-light-bulbs](https://github.com/Amankumar021/leet-code_solution/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Amankumar021/leet-code_solution/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -256,6 +258,7 @@ a repo based on solution on leetcode
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Amankumar021/leet-code_solution/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Amankumar021/leet-code_solution/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Amankumar021/leet-code_solution/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Amankumar021/leet-code_solution/tree/master/3894-traffic-signal-color) |
 ## Trie
 |  |
 | ------- |
