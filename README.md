@@ -120,6 +120,7 @@ a repo based on solution on leetcode
 | [0001-two-sum](https://github.com/Amankumar021/leet-code_solution/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Amankumar021/leet-code_solution/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Amankumar021/leet-code_solution/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/Amankumar021/leet-code_solution/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/Amankumar021/leet-code_solution/tree/master/0031-next-permutation) |
 | [0048-rotate-image](https://github.com/Amankumar021/leet-code_solution/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Amankumar021/leet-code_solution/tree/master/0049-group-anagrams) |
@@ -186,6 +187,7 @@ a repo based on solution on leetcode
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Amankumar021/leet-code_solution/tree/master/0015-3sum) |
+| [0027-remove-element](https://github.com/Amankumar021/leet-code_solution/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Amankumar021/leet-code_solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/Amankumar021/leet-code_solution/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/Amankumar021/leet-code_solution/tree/master/0088-merge-sorted-array) |
