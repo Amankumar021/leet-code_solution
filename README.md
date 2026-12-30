@@ -154,6 +154,7 @@ a repo based on solution on leetcode
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amankumar021/leet-code_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1970-last-day-where-you-can-still-cross](https://github.com/Amankumar021/leet-code_solution/tree/master/1970-last-day-where-you-can-still-cross) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Amankumar021/leet-code_solution/tree/master/2022-convert-1d-array-into-2d-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Amankumar021/leet-code_solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Amankumar021/leet-code_solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2090-k-radius-subarray-averages](https://github.com/Amankumar021/leet-code_solution/tree/master/2090-k-radius-subarray-averages) |
 | [2104-sum-of-subarray-ranges](https://github.com/Amankumar021/leet-code_solution/tree/master/2104-sum-of-subarray-ranges) |
@@ -222,6 +223,7 @@ a repo based on solution on leetcode
 | [0652-find-duplicate-subtrees](https://github.com/Amankumar021/leet-code_solution/tree/master/0652-find-duplicate-subtrees) |
 | [0904-fruit-into-baskets](https://github.com/Amankumar021/leet-code_solution/tree/master/0904-fruit-into-baskets) |
 | [1110-delete-nodes-and-return-forest](https://github.com/Amankumar021/leet-code_solution/tree/master/1110-delete-nodes-and-return-forest) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Amankumar021/leet-code_solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Amankumar021/leet-code_solution/tree/master/2295-replace-elements-in-an-array) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Amankumar021/leet-code_solution/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Amankumar021/leet-code_solution/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -252,6 +254,7 @@ a repo based on solution on leetcode
 | [1844-replace-all-digits-with-characters](https://github.com/Amankumar021/leet-code_solution/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amankumar021/leet-code_solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/Amankumar021/leet-code_solution/tree/master/2024-maximize-the-confusion-of-an-exam) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Amankumar021/leet-code_solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Amankumar021/leet-code_solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Amankumar021/leet-code_solution/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Amankumar021/leet-code_solution/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -463,6 +466,7 @@ a repo based on solution on leetcode
 | ------- |
 | [0169-majority-element](https://github.com/Amankumar021/leet-code_solution/tree/master/0169-majority-element) |
 | [0561-array-partition](https://github.com/Amankumar021/leet-code_solution/tree/master/0561-array-partition) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Amankumar021/leet-code_solution/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
