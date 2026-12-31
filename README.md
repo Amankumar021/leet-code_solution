@@ -196,6 +196,7 @@ a repo based on solution on leetcode
 | [0031-next-permutation](https://github.com/Amankumar021/leet-code_solution/tree/master/0031-next-permutation) |
 | [0088-merge-sorted-array](https://github.com/Amankumar021/leet-code_solution/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Amankumar021/leet-code_solution/tree/master/0125-valid-palindrome) |
+| [0142-linked-list-cycle-ii](https://github.com/Amankumar021/leet-code_solution/tree/master/0142-linked-list-cycle-ii) |
 | [0392-is-subsequence](https://github.com/Amankumar021/leet-code_solution/tree/master/0392-is-subsequence) |
 | [0455-assign-cookies](https://github.com/Amankumar021/leet-code_solution/tree/master/0455-assign-cookies) |
 | [0658-find-k-closest-elements](https://github.com/Amankumar021/leet-code_solution/tree/master/0658-find-k-closest-elements) |
@@ -216,6 +217,7 @@ a repo based on solution on leetcode
 | [0076-minimum-window-substring](https://github.com/Amankumar021/leet-code_solution/tree/master/0076-minimum-window-substring) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Amankumar021/leet-code_solution/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0128-longest-consecutive-sequence](https://github.com/Amankumar021/leet-code_solution/tree/master/0128-longest-consecutive-sequence) |
+| [0142-linked-list-cycle-ii](https://github.com/Amankumar021/leet-code_solution/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/Amankumar021/leet-code_solution/tree/master/0169-majority-element) |
 | [0219-contains-duplicate-ii](https://github.com/Amankumar021/leet-code_solution/tree/master/0219-contains-duplicate-ii) |
 | [0290-word-pattern](https://github.com/Amankumar021/leet-code_solution/tree/master/0290-word-pattern) |
@@ -457,6 +459,7 @@ a repo based on solution on leetcode
 ## Linked List
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Amankumar021/leet-code_solution/tree/master/0142-linked-list-cycle-ii) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Amankumar021/leet-code_solution/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Amankumar021/leet-code_solution/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Amankumar021/leet-code_solution/tree/master/0876-middle-of-the-linked-list) |
@@ -483,4 +486,8 @@ a repo based on solution on leetcode
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Amankumar021/leet-code_solution/tree/master/0278-first-bad-version) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Amankumar021/leet-code_solution/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
